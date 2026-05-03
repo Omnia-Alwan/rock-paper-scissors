@@ -1,10 +1,21 @@
 import java.util.Scanner;
+class ino{
+    private int age;
+    public void hello(int x){
+        age=x;
+    }
+    public void hello(){
+        System.out.println(age);
+    }
+}
+class sai extends ino{
 
+}
 public class Main  {
 
             public static void main(String args[]) {
 
-                Scanner s= new Scanner(System.in);
+                /*Scanner s= new Scanner(System.in);
                 System.out.println("Enter your move (0.paper/1.scissors/2.rock)");
                 String playerMove= s.nextLine();
 
@@ -33,7 +44,10 @@ public class Main  {
                 }else{
                     System.out.println("I WON, HEHEHEHHEHEHE6^^^^^");
                 }
-                System.out.println("Computer chose "+cmove);
+                System.out.println("Computer chose "+cmove);*/
+                sai s= new sai();
+                s.hello(10);
+                s.hello();
             }
 
 
